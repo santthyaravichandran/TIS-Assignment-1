@@ -1,6 +1,9 @@
 # TIS-Assignment-1
 Video for Industrial Visit 1
 
+https://drive.google.com/drive/folders/1cEIw-9HYxkfWTLRQFp-lZ9TkZsu_wfRG
+
+
 🌟 INDUSTRIAL VISIT 1 🌟
 
 I had the opportunity to visit an industry environment and gain firsthand exposure to how technology is applied in real-world operations. It was an eye-opening experience that allowed me to better understand how digital systems, tools, and workflows support daily industry activities.
